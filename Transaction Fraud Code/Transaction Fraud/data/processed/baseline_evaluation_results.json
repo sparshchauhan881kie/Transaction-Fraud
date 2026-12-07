@@ -1,0 +1,251 @@
+{
+  "validation_metrics": {
+    "dataset": "Validation",
+    "pr_auc": 0.5646,
+    "roc_auc": 0.8987,
+    "precision": 0.7122,
+    "recall": 0.7334,
+    "f1_score": 0.7226,
+    "fraud_detection_rate": 0.7334,
+    "false_positive_rate": 0.002673,
+    "false_negative_rate": 0.266638,
+    "precision_at_top_k": 0.69,
+    "avg_daily_precision_at_100": 0.69,
+    "confusion_matrix": {
+      "true_negatives": 260774,
+      "false_positives": 699,
+      "false_negatives": 629,
+      "true_positives": 1730
+    },
+    "threshold_used": 0.78
+  },
+  "test_metrics": {
+    "dataset": "Test",
+    "pr_auc": 0.5448,
+    "roc_auc": 0.8906,
+    "precision": 0.6985,
+    "recall": 0.7288,
+    "f1_score": 0.7133,
+    "fraud_detection_rate": 0.7288,
+    "false_positive_rate": 0.002811,
+    "false_negative_rate": 0.271245,
+    "precision_at_top_k": 0.66,
+    "avg_daily_precision_at_100": 0.6129,
+    "confusion_matrix": {
+      "true_negatives": 260011,
+      "false_positives": 733,
+      "false_negatives": 632,
+      "true_positives": 1698
+    },
+    "threshold_used": 0.78
+  },
+  "scenario_metrics": {
+    "1": {
+      "name": "Scenario 1 (High Amount > 220)",
+      "fraud_count": 134,
+      "detected_count": 116,
+      "precision": 0.1366,
+      "recall": 0.8657,
+      "pr_auc": 0.0982
+    },
+    "2": {
+      "name": "Scenario 2 (Compromised Terminal)",
+      "fraud_count": 1496,
+      "detected_count": 1004,
+      "precision": 0.578,
+      "recall": 0.6711,
+      "pr_auc": 0.4745
+    },
+    "3": {
+      "name": "Scenario 3 (Compromised Customer / Phishing)",
+      "fraud_count": 700,
+      "detected_count": 578,
+      "precision": 0.4409,
+      "recall": 0.8257,
+      "pr_auc": 0.4222
+    }
+  },
+  "top_30_features": [
+    {
+      "feature": "amount_vs_customer_median",
+      "family": "Anomaly",
+      "importance_gain": 25023415.900390625,
+      "importance_split": 5
+    },
+    {
+      "feature": "terminal_fraud_risk_7d_lag7",
+      "family": "TerminalRisk",
+      "importance_gain": 19199295.0,
+      "importance_split": 2
+    },
+    {
+      "feature": "customer_max_amount_30d",
+      "family": "Customer",
+      "importance_gain": 1821704.0,
+      "importance_split": 3
+    },
+    {
+      "feature": "terminal_max_amount_30d",
+      "family": "Terminal",
+      "importance_gain": 415678.0,
+      "importance_split": 3
+    },
+    {
+      "feature": "tx_amount",
+      "family": "Transaction",
+      "importance_gain": 415037.69921875,
+      "importance_split": 2
+    },
+    {
+      "feature": "amount_vs_customer_max",
+      "family": "Anomaly",
+      "importance_gain": 349157.80078125,
+      "importance_split": 3
+    },
+    {
+      "feature": "customer_avg_amount_7d",
+      "family": "Customer",
+      "importance_gain": 273092.80078125,
+      "importance_split": 3
+    },
+    {
+      "feature": "terminal_fraud_count_14d_lag7",
+      "family": "TerminalRisk",
+      "importance_gain": 175966.0,
+      "importance_split": 1
+    },
+    {
+      "feature": "customer_avg_amount_30d",
+      "family": "Customer",
+      "importance_gain": 162319.6953125,
+      "importance_split": 2
+    },
+    {
+      "feature": "terminal_avg_amount_30d",
+      "family": "Terminal",
+      "importance_gain": 135608.80078125,
+      "importance_split": 2
+    },
+    {
+      "feature": "terminal_unique_customers_30d",
+      "family": "Terminal",
+      "importance_gain": 134121.703125,
+      "importance_split": 2
+    },
+    {
+      "feature": "customer_median_amount_30d",
+      "family": "Customer",
+      "importance_gain": 111581.73046875,
+      "importance_split": 5
+    },
+    {
+      "feature": "terminal_fraud_risk_28d_lag7",
+      "family": "TerminalRisk",
+      "importance_gain": 100563.3984375,
+      "importance_split": 5
+    },
+    {
+      "feature": "customer_amount_sum_30d",
+      "family": "Customer",
+      "importance_gain": 94827.8984375,
+      "importance_split": 1
+    },
+    {
+      "feature": "customer_terminal_avg_amount",
+      "family": "Relationship",
+      "importance_gain": 51687.69921875,
+      "importance_split": 2
+    },
+    {
+      "feature": "terminal_customer_degree",
+      "family": "Graph",
+      "importance_gain": 43873.19921875,
+      "importance_split": 1
+    },
+    {
+      "feature": "terminal_min_amount_30d",
+      "family": "Terminal",
+      "importance_gain": 36713.69921875,
+      "importance_split": 2
+    },
+    {
+      "feature": "tx_week_of_year",
+      "family": "Transaction",
+      "importance_gain": 30612.400390625,
+      "importance_split": 1
+    },
+    {
+      "feature": "terminal_tx_count_30d",
+      "family": "Terminal",
+      "importance_gain": 27480.1796875,
+      "importance_split": 2
+    },
+    {
+      "feature": "customer_amount_sum_7d",
+      "family": "Customer",
+      "importance_gain": 23419.69921875,
+      "importance_split": 1
+    },
+    {
+      "feature": "customer_std_amount_30d",
+      "family": "Customer",
+      "importance_gain": 23193.099609375,
+      "importance_split": 1
+    },
+    {
+      "feature": "customer_terminal_max_amount",
+      "family": "Relationship",
+      "importance_gain": 18158.400390625,
+      "importance_split": 1
+    },
+    {
+      "feature": "customer_min_amount_30d",
+      "family": "Customer",
+      "importance_gain": 15254.099609375,
+      "importance_split": 1
+    },
+    {
+      "feature": "tx_day_of_month",
+      "family": "Transaction",
+      "importance_gain": 14368.5,
+      "importance_split": 1
+    },
+    {
+      "feature": "terminal_median_amount_30d",
+      "family": "Terminal",
+      "importance_gain": 14297.900390625,
+      "importance_split": 1
+    },
+    {
+      "feature": "customer_primary_terminal_ratio",
+      "family": "Relationship",
+      "importance_gain": 13783.2001953125,
+      "importance_split": 1
+    },
+    {
+      "feature": "terminal_fraud_risk_14d_lag7",
+      "family": "TerminalRisk",
+      "importance_gain": 8855.7998046875,
+      "importance_split": 1
+    },
+    {
+      "feature": "customer_terminal_degree",
+      "family": "Graph",
+      "importance_gain": 8284.16015625,
+      "importance_split": 1
+    },
+    {
+      "feature": "tx_minute",
+      "family": "Transaction",
+      "importance_gain": 7456.1298828125,
+      "importance_split": 1
+    },
+    {
+      "feature": "amount_zscore_customer",
+      "family": "Anomaly",
+      "importance_gain": 7414.68994140625,
+      "importance_split": 1
+    }
+  ],
+  "training_duration_sec": 8.7
+}

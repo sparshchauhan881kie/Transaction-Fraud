@@ -1,0 +1,295 @@
+{
+  "dataset_split": {
+    "train_size": 1227249,
+    "validation_size": 263832,
+    "test_size": 263074,
+    "total_features": 109
+  },
+  "target_and_concept_drift": {
+    "train_fraud_prevalence": 0.008142,
+    "validation_fraud_prevalence": 0.008941,
+    "test_fraud_prevalence": 0.008857,
+    "target_psi": 0.0,
+    "scenario_shares_train": {
+      "scenario_1": 0.0689,
+      "scenario_2": 0.6082,
+      "scenario_3": 0.323
+    },
+    "scenario_shares_test": {
+      "scenario_1": 0.0575,
+      "scenario_2": 0.6421,
+      "scenario_3": 0.3004
+    },
+    "scenario_js_divergence": 0.0262
+  },
+  "covariate_shift_summary": {
+    "total_features": 109,
+    "stable_features_count": 85,
+    "stable_features_pct": 77.98,
+    "moderate_drift_count": 2,
+    "moderate_drift_pct": 1.83,
+    "significant_drift_count": 22,
+    "significant_drift_pct": 20.18,
+    "mean_feature_psi": 0.3295,
+    "median_feature_psi": 0.0004,
+    "top_drifted_features": [
+      {
+        "feature": "tx_week_of_year",
+        "family": "Transaction",
+        "psi": 7.9898,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 1.0,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 2.8484,
+        "train_mean": 22.4968,
+        "test_mean": 37.53,
+        "mean_shift_pct": 66.82
+      },
+      {
+        "feature": "tx_month",
+        "family": "Transaction",
+        "psi": 6.4071,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 1.0,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 2.7865,
+        "train_mean": 5.6242,
+        "test_mean": 9.0,
+        "mean_shift_pct": 60.02
+      },
+      {
+        "feature": "customer_terminal_relationship_age_days",
+        "family": "Relationship",
+        "psi": 3.3603,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.787,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 2.5828,
+        "train_mean": 39.6725,
+        "test_mean": 134.7571,
+        "mean_shift_pct": 239.67
+      },
+      {
+        "feature": "customer_transactions_at_current_day_of_week",
+        "family": "Temporal",
+        "psi": 2.4621,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.6105,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 2.2123,
+        "train_mean": 23.5213,
+        "test_mean": 62.1476,
+        "mean_shift_pct": 164.22
+      },
+      {
+        "feature": "terminal_customer_degree",
+        "family": "Graph",
+        "psi": 1.7977,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.4607,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 1.0138,
+        "train_mean": 24.1209,
+        "test_mean": 34.1827,
+        "mean_shift_pct": 41.71
+      },
+      {
+        "feature": "terminal_unique_customer_count",
+        "family": "Graph",
+        "psi": 1.7977,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.4607,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 1.0138,
+        "train_mean": 24.1209,
+        "test_mean": 34.1827,
+        "mean_shift_pct": 41.71
+      },
+      {
+        "feature": "customer_transactions_at_current_hour",
+        "family": "Temporal",
+        "psi": 1.545,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.4868,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 1.8295,
+        "train_mean": 8.8566,
+        "test_mean": 23.3933,
+        "mean_shift_pct": 164.13
+      },
+      {
+        "feature": "customer_terminal_tx_count",
+        "family": "Relationship",
+        "psi": 1.4607,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.4966,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 1.6252,
+        "train_mean": 2.2569,
+        "test_mean": 5.9686,
+        "mean_shift_pct": 164.46
+      },
+      {
+        "feature": "customer_unique_terminal_count",
+        "family": "Graph",
+        "psi": 1.0691,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.3729,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 0.7924,
+        "train_mean": 55.4784,
+        "test_mean": 73.1082,
+        "mean_shift_pct": 31.78
+      },
+      {
+        "feature": "customer_terminal_degree",
+        "family": "Graph",
+        "psi": 1.0691,
+        "drift_status": "SIGNIFICANT_DRIFT",
+        "ks_statistic": 0.3729,
+        "ks_pvalue": 0.0,
+        "norm_wasserstein": 0.7924,
+        "train_mean": 55.4784,
+        "test_mean": 73.1082,
+        "mean_shift_pct": 31.78
+      }
+    ],
+    "most_stable_features": [
+      {
+        "feature": "unusual_customer_hour",
+        "family": "Temporal",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0319,
+        "ks_pvalue": 1.2239042118403375e-44,
+        "norm_wasserstein": 0.0644,
+        "train_mean": 0.432,
+        "test_mean": 0.4006,
+        "mean_shift_pct": -7.26
+      },
+      {
+        "feature": "unusual_customer_day",
+        "family": "Temporal",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0175,
+        "ks_pvalue": 8.293033200395933e-14,
+        "norm_wasserstein": 0.1313,
+        "train_mean": 0.0182,
+        "test_mean": 0.0005,
+        "mean_shift_pct": -97.27
+      },
+      {
+        "feature": "amount_anomaly_x_terminal_risk",
+        "family": "CrossRiskInteraction",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.004,
+        "ks_pvalue": 0.3963197833549196,
+        "norm_wasserstein": 0.0227,
+        "train_mean": 0.0077,
+        "test_mean": 0.0093,
+        "mean_shift_pct": 20.24
+      },
+      {
+        "feature": "terminal_customer_turnover_24h",
+        "family": "TurnoverAndVelocity",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0032,
+        "ks_pvalue": 0.668927896820026,
+        "norm_wasserstein": 0.0069,
+        "train_mean": 0.3587,
+        "test_mean": 0.3599,
+        "mean_shift_pct": 0.33
+      },
+      {
+        "feature": "customer_velocity_acceleration",
+        "family": "TurnoverAndVelocity",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0014,
+        "ks_pvalue": 0.9999830155388416,
+        "norm_wasserstein": 0.007,
+        "train_mean": 0.0655,
+        "test_mean": 0.0662,
+        "mean_shift_pct": 1.04
+      },
+      {
+        "feature": "new_customer_on_risky_terminal",
+        "family": "CrossRiskInteraction",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0057,
+        "ks_pvalue": 0.07910729476714307,
+        "norm_wasserstein": 0.0376,
+        "train_mean": 0.0013,
+        "test_mean": 0.0002,
+        "mean_shift_pct": -79.52
+      },
+      {
+        "feature": "customer_spend_burst_ratio",
+        "family": "TurnoverAndVelocity",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0014,
+        "ks_pvalue": 0.9999858887245735,
+        "norm_wasserstein": 0.0022,
+        "train_mean": 0.0466,
+        "test_mean": 0.0467,
+        "mean_shift_pct": 0.24
+      },
+      {
+        "feature": "terminal_spend_burst_ratio",
+        "family": "TurnoverAndVelocity",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0013,
+        "ks_pvalue": 0.9999935630500647,
+        "norm_wasserstein": 0.0043,
+        "train_mean": 0.0327,
+        "test_mean": 0.0322,
+        "mean_shift_pct": -1.41
+      },
+      {
+        "feature": "terminal_is_high_risk_7d",
+        "family": "TerminalRiskFlags",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.004,
+        "ks_pvalue": 0.4025582044813836,
+        "norm_wasserstein": 0.0255,
+        "train_mean": 0.0251,
+        "test_mean": 0.0287,
+        "mean_shift_pct": 14.36
+      },
+      {
+        "feature": "terminal_is_high_risk_14d",
+        "family": "TerminalRiskFlags",
+        "psi": 0.0,
+        "drift_status": "STABLE",
+        "ks_statistic": 0.0069,
+        "ks_pvalue": 0.017999442218418912,
+        "norm_wasserstein": 0.0365,
+        "train_mean": 0.0368,
+        "test_mean": 0.0434,
+        "mean_shift_pct": 17.97
+      }
+    ]
+  },
+  "model_generalization_divergence": {
+    "train_pr_auc": 0.7778,
+    "validation_pr_auc": 0.7576,
+    "test_pr_auc": 0.7552,
+    "pr_auc_generalization_gap": 0.0226,
+    "train_roc_auc": 0.9383,
+    "validation_roc_auc": 0.9068,
+    "test_roc_auc": 0.8941,
+    "roc_auc_generalization_gap": 0.0442,
+    "train_brier_score": 0.012846,
+    "test_brier_score": 0.013413,
+    "prediction_probability_psi": 0.1723,
+    "prediction_js_divergence": 0.0496,
+    "prediction_ks_stat": 0.089
+  }
+}

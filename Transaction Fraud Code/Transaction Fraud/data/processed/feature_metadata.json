@@ -1,0 +1,39 @@
+{
+  "dataset_info": {
+    "total_rows": 1754155,
+    "total_features": 99,
+    "target_column": "TX_FRAUD",
+    "scenario_column": "TX_FRAUD_SCENARIO"
+  },
+  "split_info": {
+    "train": {
+      "name": "Train",
+      "rows": 1227249,
+      "frauds": 9992,
+      "fraud_rate_pct": 0.8142,
+      "start": "2018-04-01 00:00:31",
+      "end": "2018-08-07 02:23:30"
+    },
+    "validation": {
+      "name": "Validation",
+      "rows": 263832,
+      "frauds": 2359,
+      "fraud_rate_pct": 0.8941,
+      "start": "2018-08-07 02:24:10",
+      "end": "2018-09-03 13:12:02"
+    },
+    "test": {
+      "name": "Test",
+      "rows": 263074,
+      "frauds": 2330,
+      "fraud_rate_pct": 0.8857,
+      "start": "2018-09-03 13:12:10",
+      "end": "2018-09-30 23:59:57"
+    },
+    "total_rows": 1754155,
+    "train_cutoff": "2018-08-07 02:24:07.200000",
+    "validation_cutoff": "2018-09-03 13:12:02.100000"
+  },
+  "leakage_status": "PASSED",
+  "execution_duration_sec": 16.24
+}

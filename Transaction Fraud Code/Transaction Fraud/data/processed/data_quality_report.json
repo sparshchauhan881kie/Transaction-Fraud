@@ -1,0 +1,57 @@
+{
+  "check_1_dataframe_type": "DataFrame",
+  "check_2_row_count": 1754155,
+  "check_3_column_count": 9,
+  "check_3_column_names": [
+    "TRANSACTION_ID",
+    "TX_DATETIME",
+    "CUSTOMER_ID",
+    "TERMINAL_ID",
+    "TX_AMOUNT",
+    "TX_TIME_SECONDS",
+    "TX_TIME_DAYS",
+    "TX_FRAUD",
+    "TX_FRAUD_SCENARIO"
+  ],
+  "check_4_data_types": {
+    "TRANSACTION_ID": "Int64",
+    "TX_DATETIME": "Datetime(time_unit='ns', time_zone=None)",
+    "CUSTOMER_ID": "Int64",
+    "TERMINAL_ID": "Int64",
+    "TX_AMOUNT": "Float64",
+    "TX_TIME_SECONDS": "Int64",
+    "TX_TIME_DAYS": "Int64",
+    "TX_FRAUD": "Int64",
+    "TX_FRAUD_SCENARIO": "Int64"
+  },
+  "check_5_missing_values_total": 0,
+  "check_5_missing_values_by_column": {
+    "TRANSACTION_ID": 0,
+    "TX_DATETIME": 0,
+    "CUSTOMER_ID": 0,
+    "TERMINAL_ID": 0,
+    "TX_AMOUNT": 0,
+    "TX_TIME_SECONDS": 0,
+    "TX_TIME_DAYS": 0,
+    "TX_FRAUD": 0,
+    "TX_FRAUD_SCENARIO": 0
+  },
+  "check_6_duplicate_transaction_ids": 0,
+  "check_7_duplicate_rows": 0,
+  "check_8_datetime_parsed": true,
+  "check_9_date_range_start": "2018-04-01 00:00:31",
+  "check_9_date_range_end": "2018-09-30 23:59:57",
+  "check_10_unique_customers": 4990,
+  "check_11_unique_terminals": 10000,
+  "check_12_fraud_distribution": {
+    "0": 1739474,
+    "1": 14681
+  },
+  "check_12_fraud_rate_pct": 0.8369,
+  "check_13_scenario_distribution": {
+    "0": 1739474,
+    "1": 973,
+    "2": 9077,
+    "3": 4631
+  }
+}

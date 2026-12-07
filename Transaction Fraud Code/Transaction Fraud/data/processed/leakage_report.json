@@ -1,0 +1,26 @@
+{
+  "status": "PASSED",
+  "check_1_target_in_features": false,
+  "check_2_scenario_in_features": false,
+  "check_3_raw_ids_in_features": [],
+  "check_4_customer_cold_start_leakage": {
+    "has_leakage": false,
+    "max_prior_1h_at_first_tx": 0,
+    "max_prior_24h_at_first_tx": 0,
+    "max_prior_30d_at_first_tx": 0,
+    "max_prior_sum_30d_at_first_tx": 0.0
+  },
+  "check_5_terminal_cold_start_leakage": {
+    "has_leakage": false,
+    "max_prior_1h_at_first_tx": 0,
+    "max_prior_24h_at_first_tx": 0,
+    "max_prior_30d_at_first_tx": 0
+  },
+  "check_6_chronological_overlap": {
+    "has_overlap": false,
+    "train_max_dt": "2018-08-07 02:23:30",
+    "val_min_dt": "2018-08-07 02:24:10",
+    "val_max_dt": "2018-09-03 13:12:02",
+    "test_min_dt": "2018-09-03 13:12:10"
+  }
+}

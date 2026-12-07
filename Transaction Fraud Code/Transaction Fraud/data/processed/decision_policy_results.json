@@ -1,0 +1,31 @@
+{
+  "total_transactions": 263074,
+  "total_frauds": 2330,
+  "total_fraud_exposure_dollars": 299672.13,
+  "tier_counts": {
+    "auto_decline": 2008,
+    "step_up_challenge": 3960,
+    "auto_approve": 257106
+  },
+  "tier_percentages": {
+    "auto_decline_pct": 0.76,
+    "step_up_challenge_pct": 1.51,
+    "auto_approve_pct": 97.73
+  },
+  "effective_fraud_prevention": {
+    "decline_frauds_stopped": 1674,
+    "challenge_frauds_recovered": 168,
+    "total_frauds_stopped": 1842,
+    "effective_recall": 79.06,
+    "dollars_saved": 273504.62,
+    "dollar_recovery_rate_pct": 91.27
+  },
+  "friction_and_costs": {
+    "hard_declined_false_positives": 334,
+    "challenge_friction_legit_users": 3783,
+    "challenge_cost_total": 396.0,
+    "false_decline_cost_total": 5010.0,
+    "unrecovered_fraud_loss": 26167.51,
+    "net_financial_loss": 31573.51
+  }
+}

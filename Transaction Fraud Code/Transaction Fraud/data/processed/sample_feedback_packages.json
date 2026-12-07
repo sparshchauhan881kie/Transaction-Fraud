@@ -1,0 +1,1362 @@
+[
+  {
+    "package_id": "AFP-F74B18266EFE",
+    "transaction_id": 1491297,
+    "tx_datetime": "2018-09-03 13:32:39",
+    "customer_id": 3749,
+    "terminal_id": 2232,
+    "tx_amount": 244.35,
+    "composite_risk_score": 76.29,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5798,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7917,
+      "model_2_terminal": 0.367000013589859,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.8732
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL1_AMOUNT_SURGE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 4,
+    "alert_categories_triggered": [
+      "AMOUNT_ANOMALY",
+      "MODEL_AMOUNT_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "6c853d21-8b9a-4e83-b634-f1e38d9604e7",
+        "alert_name": "HIGH_ABSOLUTE_AMOUNT",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "MEDIUM",
+        "transaction_id": 1491297,
+        "customer_id": 3749,
+        "terminal_id": 2232,
+        "tx_datetime": "2018-09-03 13:32:39",
+        "tx_amount": 244.35,
+        "evidence": {
+          "amount": 244.35,
+          "threshold": 220.0
+        },
+        "rule_id": "RULE_001_HIGH_AMOUNT",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.750893+00:00"
+      },
+      {
+        "alert_id": "58c5a892-521b-4ddc-b230-7d26e4124983",
+        "alert_name": "CUSTOMER_AMOUNT_SURGE",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "HIGH",
+        "transaction_id": 1491297,
+        "customer_id": 3749,
+        "terminal_id": 2232,
+        "tx_datetime": "2018-09-03 13:32:39",
+        "tx_amount": 244.35,
+        "evidence": {
+          "amount_vs_median_ratio": 6.68
+        },
+        "rule_id": "RULE_002_AMOUNT_MEDIAN_SURGE",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.750903+00:00"
+      },
+      {
+        "alert_id": "aa8800af-3724-424c-bcc0-abd73f0bdf5d",
+        "alert_name": "ALERT_MODEL1_AMOUNT_SURGE",
+        "category": "MODEL_AMOUNT_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1491297,
+        "customer_id": 3749,
+        "terminal_id": 2232,
+        "tx_datetime": "2018-09-03 13:32:39",
+        "tx_amount": 244.35,
+        "evidence": {
+          "signal_score": 0.7917,
+          "threshold": 0.76,
+          "model": "LightGBM Amount Specialist"
+        },
+        "rule_id": "MODEL_001_AMOUNT_SPECIALIST",
+        "model_source": "MODEL_1_AMOUNT",
+        "timestamp": "2026-09-16T06:52:12.750911+00:00"
+      },
+      {
+        "alert_id": "bbbefe72-0f23-4e7e-8e97-81484d75bb31",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1491297,
+        "customer_id": 3749,
+        "terminal_id": 2232,
+        "tx_datetime": "2018-09-03 13:32:39",
+        "tx_amount": 244.35,
+        "evidence": {
+          "signal_score": 0.8732,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.750918+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7917,
+        "model_2_terminal": 0.367000013589859,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.8732
+      },
+      "entity_context": {
+        "scenario": 3
+      }
+    },
+    "reasons": [
+      "[MEDIUM] HIGH_ABSOLUTE_AMOUNT",
+      "[HIGH] CUSTOMER_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL1_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.751003+00:00"
+  },
+  {
+    "package_id": "AFP-CCD7E17C04C0",
+    "transaction_id": 1491647,
+    "tx_datetime": "2018-09-03 14:02:11",
+    "customer_id": 830,
+    "terminal_id": 8174,
+    "tx_amount": 221.26,
+    "composite_risk_score": 60.75,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5791,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7891,
+      "model_2_terminal": 0.37310001254081726,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.8682
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL1_AMOUNT_SURGE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 3,
+    "alert_categories_triggered": [
+      "AMOUNT_ANOMALY",
+      "MODEL_AMOUNT_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "a6849f48-e109-4f80-93b9-5dbb0640c6e6",
+        "alert_name": "HIGH_ABSOLUTE_AMOUNT",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "MEDIUM",
+        "transaction_id": 1491647,
+        "customer_id": 830,
+        "terminal_id": 8174,
+        "tx_datetime": "2018-09-03 14:02:11",
+        "tx_amount": 221.26,
+        "evidence": {
+          "amount": 221.26,
+          "threshold": 220.0
+        },
+        "rule_id": "RULE_001_HIGH_AMOUNT",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.796751+00:00"
+      },
+      {
+        "alert_id": "82a364dd-46c1-42a7-88e9-0a489d67fd0e",
+        "alert_name": "ALERT_MODEL1_AMOUNT_SURGE",
+        "category": "MODEL_AMOUNT_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1491647,
+        "customer_id": 830,
+        "terminal_id": 8174,
+        "tx_datetime": "2018-09-03 14:02:11",
+        "tx_amount": 221.26,
+        "evidence": {
+          "signal_score": 0.7891,
+          "threshold": 0.76,
+          "model": "LightGBM Amount Specialist"
+        },
+        "rule_id": "MODEL_001_AMOUNT_SPECIALIST",
+        "model_source": "MODEL_1_AMOUNT",
+        "timestamp": "2026-09-16T06:52:12.796761+00:00"
+      },
+      {
+        "alert_id": "e731dd88-dedc-4ce0-88c5-b7a60f880535",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1491647,
+        "customer_id": 830,
+        "terminal_id": 8174,
+        "tx_datetime": "2018-09-03 14:02:11",
+        "tx_amount": 221.26,
+        "evidence": {
+          "signal_score": 0.8682,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.796767+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7891,
+        "model_2_terminal": 0.37310001254081726,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.8682
+      },
+      "entity_context": {
+        "scenario": 1
+      }
+    },
+    "reasons": [
+      "[MEDIUM] HIGH_ABSOLUTE_AMOUNT",
+      "[CRITICAL] ALERT_MODEL1_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.796836+00:00"
+  },
+  {
+    "package_id": "AFP-7B71BECAB554",
+    "transaction_id": 1491895,
+    "tx_datetime": "2018-09-03 14:27:09",
+    "customer_id": 3690,
+    "terminal_id": 6487,
+    "tx_amount": 179.60000000000002,
+    "composite_risk_score": 52.02,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.667,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7213,
+      "model_2_terminal": 0.3237999975681305,
+      "model_3_velocity": 0.7178,
+      "model_4_ensemble": 0.852
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL3_VELOCITY_BURST",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 2,
+    "alert_categories_triggered": [
+      "MODEL_VELOCITY_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "88d989a9-5f6d-433a-85c0-ca93656ab9b0",
+        "alert_name": "ALERT_MODEL3_VELOCITY_BURST",
+        "category": "MODEL_VELOCITY_ALERT",
+        "severity": "HIGH",
+        "transaction_id": 1491895,
+        "customer_id": 3690,
+        "terminal_id": 6487,
+        "tx_datetime": "2018-09-03 14:27:09",
+        "tx_amount": 179.60000000000002,
+        "evidence": {
+          "signal_score": 0.7178,
+          "threshold": 0.6,
+          "model": "LightGBM Velocity Specialist"
+        },
+        "rule_id": "MODEL_003_VELOCITY_SPECIALIST",
+        "model_source": "MODEL_3_VELOCITY",
+        "timestamp": "2026-09-16T06:52:12.828940+00:00"
+      },
+      {
+        "alert_id": "7dc90332-8aea-4818-9b15-634959fe7391",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1491895,
+        "customer_id": 3690,
+        "terminal_id": 6487,
+        "tx_datetime": "2018-09-03 14:27:09",
+        "tx_amount": 179.60000000000002,
+        "evidence": {
+          "signal_score": 0.852,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.828949+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 2,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7213,
+        "model_2_terminal": 0.3237999975681305,
+        "model_3_velocity": 0.7178,
+        "model_4_ensemble": 0.852
+      },
+      "entity_context": {
+        "scenario": 3
+      }
+    },
+    "reasons": [
+      "[HIGH] ALERT_MODEL3_VELOCITY_BURST",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.829013+00:00"
+  },
+  {
+    "package_id": "AFP-635D8EBB7683",
+    "transaction_id": 1492180,
+    "tx_datetime": "2018-09-03 14:54:53",
+    "customer_id": 4631,
+    "terminal_id": 7244,
+    "tx_amount": 237.45000000000002,
+    "composite_risk_score": 74.45,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5492,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7917,
+      "model_2_terminal": 0.24420000612735748,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.8733
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL1_AMOUNT_SURGE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 4,
+    "alert_categories_triggered": [
+      "AMOUNT_ANOMALY",
+      "MODEL_AMOUNT_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "7bd711b7-c2e4-4372-89e4-5cf72b0bbe8e",
+        "alert_name": "HIGH_ABSOLUTE_AMOUNT",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "MEDIUM",
+        "transaction_id": 1492180,
+        "customer_id": 4631,
+        "terminal_id": 7244,
+        "tx_datetime": "2018-09-03 14:54:53",
+        "tx_amount": 237.45000000000002,
+        "evidence": {
+          "amount": 237.45000000000002,
+          "threshold": 220.0
+        },
+        "rule_id": "RULE_001_HIGH_AMOUNT",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.865619+00:00"
+      },
+      {
+        "alert_id": "886e4051-193e-424c-b40e-9f133820b1d0",
+        "alert_name": "CUSTOMER_AMOUNT_SURGE",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "HIGH",
+        "transaction_id": 1492180,
+        "customer_id": 4631,
+        "terminal_id": 7244,
+        "tx_datetime": "2018-09-03 14:54:53",
+        "tx_amount": 237.45000000000002,
+        "evidence": {
+          "amount_vs_median_ratio": 5.19
+        },
+        "rule_id": "RULE_002_AMOUNT_MEDIAN_SURGE",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.865631+00:00"
+      },
+      {
+        "alert_id": "5a156656-77a7-4461-afbe-ae351282076b",
+        "alert_name": "ALERT_MODEL1_AMOUNT_SURGE",
+        "category": "MODEL_AMOUNT_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492180,
+        "customer_id": 4631,
+        "terminal_id": 7244,
+        "tx_datetime": "2018-09-03 14:54:53",
+        "tx_amount": 237.45000000000002,
+        "evidence": {
+          "signal_score": 0.7917,
+          "threshold": 0.76,
+          "model": "LightGBM Amount Specialist"
+        },
+        "rule_id": "MODEL_001_AMOUNT_SPECIALIST",
+        "model_source": "MODEL_1_AMOUNT",
+        "timestamp": "2026-09-16T06:52:12.865639+00:00"
+      },
+      {
+        "alert_id": "6a73a798-d173-4ad2-b115-0c44916f054a",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492180,
+        "customer_id": 4631,
+        "terminal_id": 7244,
+        "tx_datetime": "2018-09-03 14:54:53",
+        "tx_amount": 237.45000000000002,
+        "evidence": {
+          "signal_score": 0.8733,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.865644+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7917,
+        "model_2_terminal": 0.24420000612735748,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.8733
+      },
+      "entity_context": {
+        "scenario": 3
+      }
+    },
+    "reasons": [
+      "[MEDIUM] HIGH_ABSOLUTE_AMOUNT",
+      "[HIGH] CUSTOMER_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL1_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.865725+00:00"
+  },
+  {
+    "package_id": "AFP-9B447691A7FE",
+    "transaction_id": 1492560,
+    "tx_datetime": "2018-09-03 15:28:58",
+    "customer_id": 1631,
+    "terminal_id": 6954,
+    "tx_amount": 61.47,
+    "composite_risk_score": 83.56,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5927,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.0892,
+      "model_2_terminal": 0.9796000123023987,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.8738
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 3,
+    "alert_categories_triggered": [
+      "TERMINAL_RISK",
+      "MODEL_TERMINAL_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "9f96daa2-3d4f-46a8-a32f-4f0fd8e5a7b3",
+        "alert_name": "COMPROMISED_TERMINAL_SPIKE",
+        "category": "TERMINAL_RISK",
+        "severity": "CRITICAL",
+        "transaction_id": 1492560,
+        "customer_id": 1631,
+        "terminal_id": 6954,
+        "tx_datetime": "2018-09-03 15:28:58",
+        "tx_amount": 61.47,
+        "evidence": {
+          "terminal_fraud_risk_7d": 1.0,
+          "fraud_count_14d": 11.0
+        },
+        "rule_id": "RULE_003_TERMINAL_CHARGEBACK_RISK",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.915218+00:00"
+      },
+      {
+        "alert_id": "afa925b7-97fd-48d1-8f25-6708da889dce",
+        "alert_name": "ALERT_MODEL2_TERMINAL_COMPROMISE",
+        "category": "MODEL_TERMINAL_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492560,
+        "customer_id": 1631,
+        "terminal_id": 6954,
+        "tx_datetime": "2018-09-03 15:28:58",
+        "tx_amount": 61.47,
+        "evidence": {
+          "signal_score": 0.9796000123023987,
+          "threshold": 0.83,
+          "model": "XGBoost Terminal Specialist"
+        },
+        "rule_id": "MODEL_002_TERMINAL_SPECIALIST",
+        "model_source": "MODEL_2_TERMINAL",
+        "timestamp": "2026-09-16T06:52:12.915228+00:00"
+      },
+      {
+        "alert_id": "31b86d2c-49ef-4d71-a33b-a294fe565db4",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492560,
+        "customer_id": 1631,
+        "terminal_id": 6954,
+        "tx_datetime": "2018-09-03 15:28:58",
+        "tx_amount": 61.47,
+        "evidence": {
+          "signal_score": 0.8738,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.915234+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.0892,
+        "model_2_terminal": 0.9796000123023987,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.8738
+      },
+      "entity_context": {
+        "scenario": 2
+      }
+    },
+    "reasons": [
+      "[CRITICAL] COMPROMISED_TERMINAL_SPIKE",
+      "[CRITICAL] ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.915304+00:00"
+  },
+  {
+    "package_id": "AFP-CD06EA5F661E",
+    "transaction_id": 1492564,
+    "tx_datetime": "2018-09-03 15:29:16",
+    "customer_id": 4542,
+    "terminal_id": 70,
+    "tx_amount": 11.69,
+    "composite_risk_score": 86.15,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5775,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.0722,
+      "model_2_terminal": 0.9797000288963318,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.84
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 4,
+    "alert_categories_triggered": [
+      "TERMINAL_RISK",
+      "VELOCITY_BURST",
+      "MODEL_TERMINAL_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "2b6d3f8e-0612-45fa-b158-aca81cf00927",
+        "alert_name": "COMPROMISED_TERMINAL_SPIKE",
+        "category": "TERMINAL_RISK",
+        "severity": "CRITICAL",
+        "transaction_id": 1492564,
+        "customer_id": 4542,
+        "terminal_id": 70,
+        "tx_datetime": "2018-09-03 15:29:16",
+        "tx_amount": 11.69,
+        "evidence": {
+          "terminal_fraud_risk_7d": 0.7778,
+          "fraud_count_14d": 9.0
+        },
+        "rule_id": "RULE_003_TERMINAL_CHARGEBACK_RISK",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.915809+00:00"
+      },
+      {
+        "alert_id": "b923e768-33d9-49fa-836a-ccedd81e563a",
+        "alert_name": "RAPID_VELOCITY_BURST",
+        "category": "VELOCITY_BURST",
+        "severity": "MEDIUM",
+        "transaction_id": 1492564,
+        "customer_id": 4542,
+        "terminal_id": 70,
+        "tx_datetime": "2018-09-03 15:29:16",
+        "tx_amount": 11.69,
+        "evidence": {
+          "velocity_acceleration": 0.0,
+          "velocity_ratio": 12.0
+        },
+        "rule_id": "RULE_004_VELOCITY_ACCELERATION",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.915819+00:00"
+      },
+      {
+        "alert_id": "2cdb4431-1efe-40de-aaff-cafc1e8d0c8d",
+        "alert_name": "ALERT_MODEL2_TERMINAL_COMPROMISE",
+        "category": "MODEL_TERMINAL_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492564,
+        "customer_id": 4542,
+        "terminal_id": 70,
+        "tx_datetime": "2018-09-03 15:29:16",
+        "tx_amount": 11.69,
+        "evidence": {
+          "signal_score": 0.9797000288963318,
+          "threshold": 0.83,
+          "model": "XGBoost Terminal Specialist"
+        },
+        "rule_id": "MODEL_002_TERMINAL_SPECIALIST",
+        "model_source": "MODEL_2_TERMINAL",
+        "timestamp": "2026-09-16T06:52:12.915826+00:00"
+      },
+      {
+        "alert_id": "2a565906-0a48-4a85-90eb-cf9e50b3eb80",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492564,
+        "customer_id": 4542,
+        "terminal_id": 70,
+        "tx_datetime": "2018-09-03 15:29:16",
+        "tx_amount": 11.69,
+        "evidence": {
+          "signal_score": 0.84,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.915831+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 4,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.0722,
+        "model_2_terminal": 0.9797000288963318,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.84
+      },
+      "entity_context": {
+        "scenario": 2
+      }
+    },
+    "reasons": [
+      "[CRITICAL] COMPROMISED_TERMINAL_SPIKE",
+      "[MEDIUM] RAPID_VELOCITY_BURST",
+      "[CRITICAL] ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.915913+00:00"
+  },
+  {
+    "package_id": "AFP-259C330D56B6",
+    "transaction_id": 1492647,
+    "tx_datetime": "2018-09-03 15:37:09",
+    "customer_id": 1817,
+    "terminal_id": 9691,
+    "tx_amount": 337.1,
+    "composite_risk_score": 61.23,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5871,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7917,
+      "model_2_terminal": 0.3959999978542328,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.8734
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL1_AMOUNT_SURGE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 3,
+    "alert_categories_triggered": [
+      "AMOUNT_ANOMALY",
+      "MODEL_AMOUNT_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "c89ce6dd-5775-4d0b-ab55-d32e5f6d1056",
+        "alert_name": "HIGH_ABSOLUTE_AMOUNT",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "MEDIUM",
+        "transaction_id": 1492647,
+        "customer_id": 1817,
+        "terminal_id": 9691,
+        "tx_datetime": "2018-09-03 15:37:09",
+        "tx_amount": 337.1,
+        "evidence": {
+          "amount": 337.1,
+          "threshold": 220.0
+        },
+        "rule_id": "RULE_001_HIGH_AMOUNT",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.926470+00:00"
+      },
+      {
+        "alert_id": "0453db98-ffd2-40cc-a77f-385d4afbc151",
+        "alert_name": "ALERT_MODEL1_AMOUNT_SURGE",
+        "category": "MODEL_AMOUNT_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492647,
+        "customer_id": 1817,
+        "terminal_id": 9691,
+        "tx_datetime": "2018-09-03 15:37:09",
+        "tx_amount": 337.1,
+        "evidence": {
+          "signal_score": 0.7917,
+          "threshold": 0.76,
+          "model": "LightGBM Amount Specialist"
+        },
+        "rule_id": "MODEL_001_AMOUNT_SPECIALIST",
+        "model_source": "MODEL_1_AMOUNT",
+        "timestamp": "2026-09-16T06:52:12.926481+00:00"
+      },
+      {
+        "alert_id": "042e9820-3985-4bdb-8506-3d7427add828",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492647,
+        "customer_id": 1817,
+        "terminal_id": 9691,
+        "tx_datetime": "2018-09-03 15:37:09",
+        "tx_amount": 337.1,
+        "evidence": {
+          "signal_score": 0.8734,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.926487+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7917,
+        "model_2_terminal": 0.3959999978542328,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.8734
+      },
+      "entity_context": {
+        "scenario": 3
+      }
+    },
+    "reasons": [
+      "[MEDIUM] HIGH_ABSOLUTE_AMOUNT",
+      "[CRITICAL] ALERT_MODEL1_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.926568+00:00"
+  },
+  {
+    "package_id": "AFP-45989470E7D7",
+    "transaction_id": 1492652,
+    "tx_datetime": "2018-09-03 15:37:31",
+    "customer_id": 1376,
+    "terminal_id": 8023,
+    "tx_amount": 167.39999999999998,
+    "composite_risk_score": 72.54,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5756,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7917,
+      "model_2_terminal": 0.36579999327659607,
+      "model_3_velocity": 0.1022,
+      "model_4_ensemble": 0.8726
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL1_AMOUNT_SURGE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 3,
+    "alert_categories_triggered": [
+      "AMOUNT_ANOMALY",
+      "MODEL_AMOUNT_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "d739303e-96b8-45f6-8637-91f8256be37d",
+        "alert_name": "CUSTOMER_AMOUNT_SURGE",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "HIGH",
+        "transaction_id": 1492652,
+        "customer_id": 1376,
+        "terminal_id": 8023,
+        "tx_datetime": "2018-09-03 15:37:31",
+        "tx_amount": 167.39999999999998,
+        "evidence": {
+          "amount_vs_median_ratio": 5.18
+        },
+        "rule_id": "RULE_002_AMOUNT_MEDIAN_SURGE",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.927194+00:00"
+      },
+      {
+        "alert_id": "4835e603-a96e-4606-b519-f5a912d3acd2",
+        "alert_name": "ALERT_MODEL1_AMOUNT_SURGE",
+        "category": "MODEL_AMOUNT_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492652,
+        "customer_id": 1376,
+        "terminal_id": 8023,
+        "tx_datetime": "2018-09-03 15:37:31",
+        "tx_amount": 167.39999999999998,
+        "evidence": {
+          "signal_score": 0.7917,
+          "threshold": 0.76,
+          "model": "LightGBM Amount Specialist"
+        },
+        "rule_id": "MODEL_001_AMOUNT_SPECIALIST",
+        "model_source": "MODEL_1_AMOUNT",
+        "timestamp": "2026-09-16T06:52:12.927203+00:00"
+      },
+      {
+        "alert_id": "3c980ce8-7b99-4942-9a55-4799b792de1d",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492652,
+        "customer_id": 1376,
+        "terminal_id": 8023,
+        "tx_datetime": "2018-09-03 15:37:31",
+        "tx_amount": 167.39999999999998,
+        "evidence": {
+          "signal_score": 0.8726,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.927209+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7917,
+        "model_2_terminal": 0.36579999327659607,
+        "model_3_velocity": 0.1022,
+        "model_4_ensemble": 0.8726
+      },
+      "entity_context": {
+        "scenario": 3
+      }
+    },
+    "reasons": [
+      "[HIGH] CUSTOMER_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL1_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.927277+00:00"
+  },
+  {
+    "package_id": "AFP-DBC58C785358",
+    "transaction_id": 1492768,
+    "tx_datetime": "2018-09-03 15:50:40",
+    "customer_id": 4527,
+    "terminal_id": 3721,
+    "tx_amount": 6.99,
+    "composite_risk_score": 83.87,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5979,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.0892,
+      "model_2_terminal": 0.9778000116348267,
+      "model_3_velocity": 0.1486,
+      "model_4_ensemble": 0.8739
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 3,
+    "alert_categories_triggered": [
+      "TERMINAL_RISK",
+      "MODEL_TERMINAL_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "c7d987d7-9c0f-4a2b-b95d-ebd8e9469121",
+        "alert_name": "COMPROMISED_TERMINAL_SPIKE",
+        "category": "TERMINAL_RISK",
+        "severity": "CRITICAL",
+        "transaction_id": 1492768,
+        "customer_id": 4527,
+        "terminal_id": 3721,
+        "tx_datetime": "2018-09-03 15:50:40",
+        "tx_amount": 6.99,
+        "evidence": {
+          "terminal_fraud_risk_7d": 1.0,
+          "fraud_count_14d": 5.0
+        },
+        "rule_id": "RULE_003_TERMINAL_CHARGEBACK_RISK",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.942471+00:00"
+      },
+      {
+        "alert_id": "425405af-8b2b-49e2-98bd-95170acaf26c",
+        "alert_name": "ALERT_MODEL2_TERMINAL_COMPROMISE",
+        "category": "MODEL_TERMINAL_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492768,
+        "customer_id": 4527,
+        "terminal_id": 3721,
+        "tx_datetime": "2018-09-03 15:50:40",
+        "tx_amount": 6.99,
+        "evidence": {
+          "signal_score": 0.9778000116348267,
+          "threshold": 0.83,
+          "model": "XGBoost Terminal Specialist"
+        },
+        "rule_id": "MODEL_002_TERMINAL_SPECIALIST",
+        "model_source": "MODEL_2_TERMINAL",
+        "timestamp": "2026-09-16T06:52:12.942480+00:00"
+      },
+      {
+        "alert_id": "00c9b2af-ec9e-44e0-a31f-640f469b0245",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492768,
+        "customer_id": 4527,
+        "terminal_id": 3721,
+        "tx_datetime": "2018-09-03 15:50:40",
+        "tx_amount": 6.99,
+        "evidence": {
+          "signal_score": 0.8739,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.942487+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.0892,
+        "model_2_terminal": 0.9778000116348267,
+        "model_3_velocity": 0.1486,
+        "model_4_ensemble": 0.8739
+      },
+      "entity_context": {
+        "scenario": 2
+      }
+    },
+    "reasons": [
+      "[CRITICAL] COMPROMISED_TERMINAL_SPIKE",
+      "[CRITICAL] ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.942554+00:00"
+  },
+  {
+    "package_id": "AFP-5276ACBF07D0",
+    "transaction_id": 1492811,
+    "tx_datetime": "2018-09-03 15:55:29",
+    "customer_id": 2684,
+    "terminal_id": 1708,
+    "tx_amount": 209.85,
+    "composite_risk_score": 71.26,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5544,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7917,
+      "model_2_terminal": 0.2655999958515167,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.8729
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL1_AMOUNT_SURGE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 3,
+    "alert_categories_triggered": [
+      "AMOUNT_ANOMALY",
+      "MODEL_AMOUNT_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "6472f7ca-a988-4bcc-b9ea-8dec898bc1b2",
+        "alert_name": "CUSTOMER_AMOUNT_SURGE",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "HIGH",
+        "transaction_id": 1492811,
+        "customer_id": 2684,
+        "terminal_id": 1708,
+        "tx_datetime": "2018-09-03 15:55:29",
+        "tx_amount": 209.85,
+        "evidence": {
+          "amount_vs_median_ratio": 7.62
+        },
+        "rule_id": "RULE_002_AMOUNT_MEDIAN_SURGE",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.948132+00:00"
+      },
+      {
+        "alert_id": "88ccb480-3bd2-4e07-8ad8-2946436715b0",
+        "alert_name": "ALERT_MODEL1_AMOUNT_SURGE",
+        "category": "MODEL_AMOUNT_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492811,
+        "customer_id": 2684,
+        "terminal_id": 1708,
+        "tx_datetime": "2018-09-03 15:55:29",
+        "tx_amount": 209.85,
+        "evidence": {
+          "signal_score": 0.7917,
+          "threshold": 0.76,
+          "model": "LightGBM Amount Specialist"
+        },
+        "rule_id": "MODEL_001_AMOUNT_SPECIALIST",
+        "model_source": "MODEL_1_AMOUNT",
+        "timestamp": "2026-09-16T06:52:12.948142+00:00"
+      },
+      {
+        "alert_id": "fb1a7d42-35c9-4ddc-9ff7-5e4ff4b20e43",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492811,
+        "customer_id": 2684,
+        "terminal_id": 1708,
+        "tx_datetime": "2018-09-03 15:55:29",
+        "tx_amount": 209.85,
+        "evidence": {
+          "signal_score": 0.8729,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.948148+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7917,
+        "model_2_terminal": 0.2655999958515167,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.8729
+      },
+      "entity_context": {
+        "scenario": 3
+      }
+    },
+    "reasons": [
+      "[HIGH] CUSTOMER_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL1_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.948221+00:00"
+  },
+  {
+    "package_id": "AFP-6575309A3F0C",
+    "transaction_id": 1492847,
+    "tx_datetime": "2018-09-03 15:59:42",
+    "customer_id": 3690,
+    "terminal_id": 7232,
+    "tx_amount": 649.6500000000001,
+    "composite_risk_score": 82.97,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.6412,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.7917,
+      "model_2_terminal": 0.39809998869895935,
+      "model_3_velocity": 0.3883,
+      "model_4_ensemble": 0.8733
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL1_AMOUNT_SURGE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 4,
+    "alert_categories_triggered": [
+      "AMOUNT_ANOMALY",
+      "MODEL_AMOUNT_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "aa89253e-2440-4262-aa08-93052b3456f2",
+        "alert_name": "HIGH_ABSOLUTE_AMOUNT",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "HIGH",
+        "transaction_id": 1492847,
+        "customer_id": 3690,
+        "terminal_id": 7232,
+        "tx_datetime": "2018-09-03 15:59:42",
+        "tx_amount": 649.6500000000001,
+        "evidence": {
+          "amount": 649.6500000000001,
+          "threshold": 220.0
+        },
+        "rule_id": "RULE_001_HIGH_AMOUNT",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.952677+00:00"
+      },
+      {
+        "alert_id": "d91dcd0b-bfb5-43f5-b661-2bbd7f49364c",
+        "alert_name": "CUSTOMER_AMOUNT_SURGE",
+        "category": "AMOUNT_ANOMALY",
+        "severity": "HIGH",
+        "transaction_id": 1492847,
+        "customer_id": 3690,
+        "terminal_id": 7232,
+        "tx_datetime": "2018-09-03 15:59:42",
+        "tx_amount": 649.6500000000001,
+        "evidence": {
+          "amount_vs_median_ratio": 7.73
+        },
+        "rule_id": "RULE_002_AMOUNT_MEDIAN_SURGE",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.952693+00:00"
+      },
+      {
+        "alert_id": "8328b3a0-4876-4a17-82db-4505a6aaf468",
+        "alert_name": "ALERT_MODEL1_AMOUNT_SURGE",
+        "category": "MODEL_AMOUNT_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492847,
+        "customer_id": 3690,
+        "terminal_id": 7232,
+        "tx_datetime": "2018-09-03 15:59:42",
+        "tx_amount": 649.6500000000001,
+        "evidence": {
+          "signal_score": 0.7917,
+          "threshold": 0.76,
+          "model": "LightGBM Amount Specialist"
+        },
+        "rule_id": "MODEL_001_AMOUNT_SPECIALIST",
+        "model_source": "MODEL_1_AMOUNT",
+        "timestamp": "2026-09-16T06:52:12.952700+00:00"
+      },
+      {
+        "alert_id": "b27e52a7-e3ec-42ee-9806-3b7f20cb5ce0",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492847,
+        "customer_id": 3690,
+        "terminal_id": 7232,
+        "tx_datetime": "2018-09-03 15:59:42",
+        "tx_amount": 649.6500000000001,
+        "evidence": {
+          "signal_score": 0.8733,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.952706+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.7917,
+        "model_2_terminal": 0.39809998869895935,
+        "model_3_velocity": 0.3883,
+        "model_4_ensemble": 0.8733
+      },
+      "entity_context": {
+        "scenario": 3
+      }
+    },
+    "reasons": [
+      "[HIGH] HIGH_ABSOLUTE_AMOUNT",
+      "[HIGH] CUSTOMER_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL1_AMOUNT_SURGE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.952785+00:00"
+  },
+  {
+    "package_id": "AFP-DFA955608FDF",
+    "transaction_id": 1492965,
+    "tx_datetime": "2018-09-03 16:13:33",
+    "customer_id": 1280,
+    "terminal_id": 5282,
+    "tx_amount": 47.42,
+    "composite_risk_score": 83.17,
+    "highest_severity": "CRITICAL",
+    "fraud_probability": 0.5861,
+    "recommended_action": "AUTO_DECLINE",
+    "model_signals": {
+      "model_1_amount": 0.0722,
+      "model_2_terminal": 0.9718999862670898,
+      "model_3_velocity": 0.1206,
+      "model_4_ensemble": 0.8702
+    },
+    "model_alerts_triggered": [
+      "ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "multi_model_agreement_count": 2,
+    "total_alerts_count": 3,
+    "alert_categories_triggered": [
+      "TERMINAL_RISK",
+      "MODEL_TERMINAL_ALERT",
+      "MODEL_ENSEMBLE_ALERT"
+    ],
+    "atomic_alerts": [
+      {
+        "alert_id": "c62f5786-9475-40fb-9fc4-718112b00f0e",
+        "alert_name": "COMPROMISED_TERMINAL_SPIKE",
+        "category": "TERMINAL_RISK",
+        "severity": "CRITICAL",
+        "transaction_id": 1492965,
+        "customer_id": 1280,
+        "terminal_id": 5282,
+        "tx_datetime": "2018-09-03 16:13:33",
+        "tx_amount": 47.42,
+        "evidence": {
+          "terminal_fraud_risk_7d": 1.0,
+          "fraud_count_14d": 14.0
+        },
+        "rule_id": "RULE_003_TERMINAL_CHARGEBACK_RISK",
+        "model_source": "HEURISTIC_RULE",
+        "timestamp": "2026-09-16T06:52:12.967922+00:00"
+      },
+      {
+        "alert_id": "3255dab3-8fdc-412a-b571-59ac28200461",
+        "alert_name": "ALERT_MODEL2_TERMINAL_COMPROMISE",
+        "category": "MODEL_TERMINAL_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492965,
+        "customer_id": 1280,
+        "terminal_id": 5282,
+        "tx_datetime": "2018-09-03 16:13:33",
+        "tx_amount": 47.42,
+        "evidence": {
+          "signal_score": 0.9718999862670898,
+          "threshold": 0.83,
+          "model": "XGBoost Terminal Specialist"
+        },
+        "rule_id": "MODEL_002_TERMINAL_SPECIALIST",
+        "model_source": "MODEL_2_TERMINAL",
+        "timestamp": "2026-09-16T06:52:12.967931+00:00"
+      },
+      {
+        "alert_id": "fac3a10f-3767-4dea-919b-8326259d9347",
+        "alert_name": "ALERT_MODEL4_GLOBAL_ENSEMBLE",
+        "category": "MODEL_ENSEMBLE_ALERT",
+        "severity": "CRITICAL",
+        "transaction_id": 1492965,
+        "customer_id": 1280,
+        "terminal_id": 5282,
+        "tx_datetime": "2018-09-03 16:13:33",
+        "tx_amount": 47.42,
+        "evidence": {
+          "signal_score": 0.8702,
+          "threshold": 0.83,
+          "model": "Heterogeneous LightGBM+XGBoost"
+        },
+        "rule_id": "MODEL_004_GLOBAL_ENSEMBLE",
+        "model_source": "MODEL_4_ENSEMBLE",
+        "timestamp": "2026-09-16T06:52:12.967937+00:00"
+      }
+    ],
+    "correlated_signals": {
+      "distinct_alert_categories": 3,
+      "is_multi_alert_correlation": true,
+      "multi_model_agreement_count": 2,
+      "synergy_bonus_applied": 12.0,
+      "model_signals": {
+        "model_1_amount": 0.0722,
+        "model_2_terminal": 0.9718999862670898,
+        "model_3_velocity": 0.1206,
+        "model_4_ensemble": 0.8702
+      },
+      "entity_context": {
+        "scenario": 2
+      }
+    },
+    "reasons": [
+      "[CRITICAL] COMPROMISED_TERMINAL_SPIKE",
+      "[CRITICAL] ALERT_MODEL2_TERMINAL_COMPROMISE",
+      "[CRITICAL] ALERT_MODEL4_GLOBAL_ENSEMBLE"
+    ],
+    "investigation_priority": "P0_CRITICAL",
+    "created_at": "2026-09-16T06:52:12.968009+00:00"
+  }
+]
